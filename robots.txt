@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://samikshverma590-ops.github.io/EzyQuick-2/sitemap.xml

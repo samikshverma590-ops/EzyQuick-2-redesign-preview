@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/EzyQuick-2-redesign-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/EzyQuick-2-redesign-preview/_next/static/chunks/2dijyhgksym-f.js"
+5:"/EzyQuick-2-redesign-preview/_next/static/chunks/23_nwmsg78dwp.js"
+6:"/EzyQuick-2-redesign-preview/_next/static/chunks/03o29tuxy_v_l.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/EzyQuick-2-redesign-preview/_next/static/chunks/04p_sd62apfr1.js"
+e:I[22016,["$3","$4","$5","$6","$d"],""]
+f:I[5014,["$3","$4","$5","$6","$d"],"default"]
+10:I[14312,["$3","$4","$5","$6","$d"],"ServiceShowcase"]
+11:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"pt-28 pb-24 sm:pt-32","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://samikshverma590-ops.github.io/EzyQuick-2/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://samikshverma590-ops.github.io/EzyQuick-2/services/\"}]}"}}],["$","div",null,{"className":"mx-auto max-w-[1440px] px-4 sm:px-8","children":[["$","div",null,{"className":"mb-12 flex flex-col justify-between gap-6 border-b border-[#091933]/12 pb-10 lg:flex-row lg:items-end","children":[["$","div",null,{"className":"max-w-3xl","children":[["$","p",null,{"className":"font-mono-hud text-xs font-semibold tracking-wider text-[#0B56E8] uppercase","children":"Nine Travel Disciplines"}],["$","h1",null,{"className":"font-display mt-2 text-4xl font-extrabold leading-[0.98] text-[#091933] sm:text-6xl","children":"Travel Services built for both business and leisure."}],["$","p",null,{"className":"mt-4 max-w-2xl text-sm leading-relaxed text-[#3B4F6B] sm:text-base","children":"Every service is coordinated by our New Delhi and Dubai desks with clear pre-booking proposals, organised documentation checklists, and single-point human support."}]]}],["$","$Le",null,{"href":"/plan-your-journey/","className":"btn-kinetic self-start px-6 py-3 text-sm lg:self-auto","children":[["$","span",null,{"children":"Start an Enquiry"}],["$","$Lf",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"h-4 w-4","aria-hidden":"true"}]]}]]}],["$","$L10",null,{}]]}]]}],[["$","script","script-0",{"src":"/EzyQuick-2-redesign-preview/_next/static/chunks/04p_sd62apfr1.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$b"}}]]
+1:[["children",{"s":"services","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4F7FC"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Travel Services — Corporate, Medical, Leisure, Visas, Flights & MICE | EzyQuick"}],["$","meta","1",{"name":"description","content":"Explore all nine EzyQuick travel services: Corporate Travel, Medical Travel, Leisure Holidays, Visa Services, Air Tickets, Hotel Bookings, Forex, Travel Insurance, and MICE."}],["$","link","2",{"rel":"canonical","href":"https://samikshverma590-ops.github.io/EzyQuick-2/services/"}],["$","meta","3",{"property":"og:title","content":"Nine Travel Services | EzyQuick"}],["$","meta","4",{"property":"og:description","content":"Complete corporate, medical, and leisure travel coordination from New Delhi and Dubai."}],["$","meta","5",{"property":"og:url","content":"https://samikshverma590-ops.github.io/EzyQuick-2/services/"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Nine Travel Services | EzyQuick"}],["$","meta","8",{"name":"twitter:description","content":"Complete corporate, medical, and leisure travel coordination from New Delhi and Dubai."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"DdVDJ8DzL6izJNEVP5urq"}
+13:null
+1b:true
+b:300
+b:C
+1a:0
+9:"$undefined"
+19:"$undefined"
+14:"$undefined"

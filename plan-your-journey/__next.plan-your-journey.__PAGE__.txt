@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/EzyQuick-2-redesign-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/EzyQuick-2-redesign-preview/_next/static/chunks/2dijyhgksym-f.js"
+5:"/EzyQuick-2-redesign-preview/_next/static/chunks/23_nwmsg78dwp.js"
+6:"/EzyQuick-2-redesign-preview/_next/static/chunks/03o29tuxy_v_l.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/EzyQuick-2-redesign-preview/_next/static/chunks/0lok5sbtvnrco.js"
+e:"JourneyEnquiryForm"
+f:I[83710,["$3","$4","$5","$6","$d"],"$e"]
+10:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6"],"$16"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"pt-28 pb-24 sm:pt-32","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://samikshverma590-ops.github.io/EzyQuick-2/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Plan Your Journey\",\"item\":\"https://samikshverma590-ops.github.io/EzyQuick-2/plan-your-journey/\"}]}"}}],["$","div",null,{"className":"mx-auto max-w-[1040px] px-4 sm:px-8","children":[["$","div",null,{"className":"mb-10 max-w-2xl","children":[["$","p",null,{"className":"font-mono-hud text-xs font-semibold tracking-wider text-[#0B56E8] uppercase","children":"Journey Brief · B2B & B2C"}],["$","h1",null,{"className":"font-display mt-2 text-4xl font-extrabold leading-[0.98] text-[#091933] sm:text-6xl","children":"Plan Your Journey."}],["$","p",null,{"className":"mt-4 text-base leading-relaxed text-[#3B4F6B]","children":"Select your service and preferred desk (New Delhi or Dubai). Form fields adapt automatically for corporate, MICE, medical, visa, flight, hotel, forex, or holiday enquiries."}]]}],["$","$Lf",null,{}],["$","div",null,{"className":"mt-10 grid gap-4 sm:grid-cols-2","children":[["$","div","delhi",{"className":"rounded-2xl border border-[#091933]/12 bg-[#FFFFFF] p-5 text-xs text-[#3B4F6B]","children":[["$","strong",null,{"className":"font-display text-sm text-[#091933]","children":["India Office"," (","DEL",")"]}],["$","p",null,{"className":"mt-1","children":"HN 3234, Shop Office No. 2, Ground Floor, Ranjit Nagar, Delhi - 110008, India"}],["$","a",null,{"href":"tel:+918527729449","className":"mt-2 inline-block font-semibold text-[#0B56E8] hover:underline","children":"+91 8527729449"}]]}],["$","div","dubai",{"className":"rounded-2xl border border-[#091933]/12 bg-[#FFFFFF] p-5 text-xs text-[#3B4F6B]","children":[["$","strong",null,{"className":"font-display text-sm text-[#091933]","children":["Dubai Office"," (","DXB",")"]}],["$","p",null,{"className":"mt-1","children":"IFZA Properties, Silicon Oasis, Dubai, UAE"}],["$","a",null,{"href":"tel:+971589658819","className":"mt-2 inline-block font-semibold text-[#0B56E8] hover:underline","children":"+971 589658819"}]]}]]}]]}]]}],[["$","script","script-0",{"src":"/EzyQuick-2-redesign-preview/_next/static/chunks/0lok5sbtvnrco.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+1:[["children",{"s":"plan-your-journey","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4F7FC"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Plan Your Journey — Custom Travel & Corporate Enquiry | EzyQuick"}],["$","meta","1",{"name":"description","content":"Submit a tailored travel brief for leisure holidays, corporate travel, MICE, medical travel, visas, air tickets, hotels, forex, or travel insurance with EzyQuick New Delhi & Dubai."}],["$","link","2",{"rel":"canonical","href":"https://samikshverma590-ops.github.io/EzyQuick-2/plan-your-journey/"}],["$","meta","3",{"property":"og:title","content":"Plan Your Journey | EzyQuick"}],["$","meta","4",{"property":"og:description","content":"Start a structured corporate or leisure travel enquiry with our New Delhi or Dubai desk."}],["$","meta","5",{"property":"og:url","content":"https://samikshverma590-ops.github.io/EzyQuick-2/plan-your-journey/"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Plan Your Journey | EzyQuick"}],["$","meta","8",{"name":"twitter:description","content":"Start a structured corporate or leisure travel enquiry with our New Delhi or Dubai desk."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$b"}},"a":"$@19","u":"$@1a","b":"DdVDJ8DzL6izJNEVP5urq"}
+12:null
+1a:true
+b:300
+b:C
+19:0
+9:"$undefined"
+18:"$undefined"
+13:"$undefined"
